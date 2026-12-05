@@ -185,7 +185,7 @@ label purple_cozy_room_switch_dlg:
             "喜欢这种氛围的房间吗, [player]?",
             "待在这感觉会变困呢...哈哈!",
             "我们在这休息一下吧~",
-            "还有圆形的窗户呢~"
+            "这还有圆形的窗户呢~"
         ]))
 
     m 3hua "[switch_quip]"
