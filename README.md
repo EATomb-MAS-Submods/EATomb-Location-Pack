@@ -1,5 +1,5 @@
 # EATomb的房间包
-[中文](https://github.com/EATomb-MAS-Submods/EATomb-Location-Pack/blob/main/README.md)
+中文
 /[English](https://github.com/EATomb-MAS-Submods/EATomb-Location-Pack/blob/main/README_EN.md)  
 
 为 **Monika After Story / MAS** 制作.
