@@ -1,4 +1,7 @@
 # EATomb Location Pack
+[中文](https://github.com/EATomb-MAS-Submods/EATomb-Location-Pack/blob/main/README.md)
+/[English](https://github.com/EATomb-MAS-Submods/EATomb-Location-Pack/blob/main/README_EN.md)  
+
 For **Monika After Story / MAS** production.
 
 ## Contents
